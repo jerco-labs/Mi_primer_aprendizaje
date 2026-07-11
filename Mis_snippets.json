@@ -2279,6 +2279,47 @@
         "        print(\"Opción no válida.\")"
     ],
     "description": "Sistema completo de registro de notas"
+  },
+
+  "Bono y Descuento": {
+    "prefix": "ñ74_bonodscto",
+    "body": [
+          "# Bono / Descuento",
+          "",
+          "def calcular_bono(salario):",
+          "    bono = salario * 0.15",
+          "    return bono",
+          "",
+          "salario = float(input(\"Ingrese el salario del trabajador: \"))",
+          "bono = calcular_bono(salario)",
+          "total = bono + salario",
+          "",
+          "print(\"\\n======== BOLETA DE PAGO ========\")",
+          "print(f\"Salario        : S/{salario:>8.2f}\")",
+          "print(f\"Bono (15%)     : S/{bono:>8.2f}\")",
+          "print(f\"Total a recibir: S/{total:>8.2f}\")",
+          "print(\"=\" * 32)",
+          "",
+          "def calcular_descuento(monto):",
+          "    if monto >= 500:",
+          "        dscto = monto * 0.10",
+          "    else:",
+          "        dscto = 0",
+          "    return dscto",
+          "",
+          "monto = float(input(\"\\nIngrese el monto de la compra: \"))",
+          "",
+          "descuento = calcular_descuento(monto)",
+          "total = monto - descuento",
+          "",
+          "print(\"\\n======= BOLETA DE COMPRA =======\")",
+          "print(f\"Monto de compra: S/{monto:>8.2f}\")",
+          "print(f\"Dscto (10%)    : S/{descuento:>8.2f}\")",
+          "print(f\"Total a pagar  : S/{total:>8.2f}\")",
+          "print(\"=\" * 32)",
+          "print(\"¡¡Gracias por su compra, vuelva pronto!!\")"
+      ],
+      "description": "Calcula el bono del trabajador y el descuento de una compra."
   }
 
 
